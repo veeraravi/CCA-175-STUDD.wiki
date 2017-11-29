@@ -1,5 +1,5 @@
 
-https://tekmarathon.com
+https://tekmarathon.com/tag/sqoop/
 
 Anytime during this exercise, if you need help on sqoop queries, use sqoop help option
 $sqoop --help
